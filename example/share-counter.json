@@ -1,0 +1,42 @@
+{
+  "origins": [
+    "https://example.com",
+    "https://www.example.com"
+  ],
+  "pages": [
+    "home",
+    "about"
+  ],
+  "pages_from_files": [
+    {
+      "file": "data/episodes.json",
+      "list": "episodes",
+      "key": "key",
+      "pad": 2
+    },
+    {
+      "file": "data/stickers.json",
+      "list": "stickers",
+      "key": "slug",
+      "prefix": "sticker-"
+    }
+  ],
+  "stats_dir": "../stats",
+  "daily_cap": 5000,
+  "timezone": "Australia/Perth",
+  "pages_from_globs": [
+    {
+      "glob": "_posts/*.md",
+      "prefix": "post-"
+    }
+  ],
+  "events": [
+    "view",
+    "read",
+    "copy_link",
+    "copy_image",
+    "share",
+    "dl_png",
+    "dl_webp"
+  ]
+}
