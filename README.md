@@ -1,6 +1,12 @@
-# Anonymous Share Counter
+# ![Anonymous Share Counter](docs/images/banner.png)
 
 Count visits, share button clicks and downloads on your own PHP site. A monthly JSON file keeps totals by day, page, action and source. For instance, a record of `2026-11-01|about|copy_link|reddit` with a value of 3 means three copy actions attributed to Reddit. It cannot tell you whether anyone sent the link.
+
+## Example report
+
+The command below reads sample data for a 28-day period. The 311 events include 281 page views, 18 link copies and 12 share clicks. One person can trigger several events.
+
+![Sample report showing visits by source, popular pages and button clicks](docs/images/report.png)
 
 ## Try it on a test site
 
