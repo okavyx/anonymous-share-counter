@@ -24,3 +24,7 @@ Use PHP 8.1 or newer on a supported PHP release. Start with an empty document ro
 The script respects Do Not Track and Global Privacy Control. It uses tab storage to avoid duplicate views. Counts are approximate. Existing cookies and request headers can reach your web server, whose access logs are separate. Keep personal data out of page keys.
 
 See [integration](docs/INTEGRATION.md), [limits](docs/TECHNICAL-SPEC.md) and [testing](CONTRIBUTING.md).
+
+## Licence
+
+[MIT](LICENSE).
